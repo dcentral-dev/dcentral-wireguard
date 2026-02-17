@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  dcentral-wireguard:
+    build: ..
+    image: dcentral-wireguard:latest
+    container_name: dcentral-wireguard-production
+    ports:
+      - "8080:8080"
+    environment:
+      - LOG_LEVEL=info
+    # Add lab-specific configuration
